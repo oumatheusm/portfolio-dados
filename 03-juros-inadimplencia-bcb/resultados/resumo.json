@@ -1,0 +1,15 @@
+{
+  "periodo": "03/2011 a 10/2026",
+  "meses": 188,
+  "inad_cartao_atual": 10.08,
+  "inad_cartao_max": 10.08,
+  "inad_cartao_max_mes": "10/2026",
+  "inad_cartao_min": 3.79,
+  "inad_cartao_min_mes": "04/2021",
+  "razao_media_cartao_vs_pf": 1.76,
+  "selic_atual": 13.65,
+  "melhor_defasagem_meses": 6,
+  "corr_var12m_melhor_defasagem": 0.796,
+  "corr_var12m_sem_defasagem": 0.524,
+  "inclinacao_pp_por_pp": 0.324
+}
